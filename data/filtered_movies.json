@@ -1,0 +1,184 @@
+[
+  {
+    "title": "X-Men: Days of Future Past",
+    "year": "2014",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "vote_average": 7.5,
+    "roi": 1.99
+  },
+  {
+    "title": "Captain America: The Winter Soldier",
+    "year": "2014",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "vote_average": 7.6,
+    "roi": 3.2
+  },
+  {
+    "title": "Big Hero 6",
+    "year": "2014",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Animation",
+      "Action",
+      "Comedy"
+    ],
+    "vote_average": 7.8,
+    "roi": 2.95
+  },
+  {
+    "title": "Guardians of the Galaxy",
+    "year": "2014",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "vote_average": 7.9,
+    "roi": 3.55
+  },
+  {
+    "title": "Inception",
+    "year": "2010",
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction",
+      "Mystery",
+      "Adventure"
+    ],
+    "vote_average": 8.1,
+    "roi": 4.16
+  },
+  {
+    "title": "How to Train Your Dragon 2",
+    "year": "2014",
+    "genres": [
+      "Fantasy",
+      "Action",
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "vote_average": 7.6,
+    "roi": 3.2
+  },
+  {
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": "2003",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "vote_average": 7.5,
+    "roi": 3.68
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": "2001",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "vote_average": 8.0,
+    "roi": 8.37
+  },
+  {
+    "title": "Gladiator",
+    "year": "2000",
+    "genres": [
+      "Action",
+      "Drama",
+      "Adventure"
+    ],
+    "vote_average": 7.9,
+    "roi": 3.44
+  },
+  {
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": "2003",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "vote_average": 8.1,
+    "roi": 10.9
+  },
+  {
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": "2002",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "vote_average": 8.0,
+    "roi": 10.73
+  },
+  {
+    "title": "Indiana Jones and the Last Crusade",
+    "year": "1989",
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "vote_average": 7.6,
+    "roi": 8.88
+  },
+  {
+    "title": "Return of the Jedi",
+    "year": "1983",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "vote_average": 7.9,
+    "roi": 16.7
+  },
+  {
+    "title": "The Empire Strikes Back",
+    "year": "1980",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "vote_average": 8.2,
+    "roi": 28.91
+  },
+  {
+    "title": "Raiders of the Lost Ark",
+    "year": "1981",
+    "genres": [
+      "Adventure",
+      "Action"
+    ],
+    "vote_average": 7.7,
+    "roi": 20.66
+  },
+  {
+    "title": "Star Wars",
+    "year": "1977",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "vote_average": 8.1,
+    "roi": 69.49
+  }
+]
